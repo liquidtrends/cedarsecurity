@@ -82,15 +82,15 @@ export default function AboutPage() {
 
           <article className="rounded-[2rem] bg-stone-900 p-8 text-white shadow-[0_10px_40px_rgba(0,0,0,0.12)] md:p-10">
             <p className="text-2xl uppercase text-white/60">
-              Trevor Rouberry
+              Trev Ruberry
             </p>
             <p className="mt-6 text-base leading-8 text-white/80">
-              Trevor Rouberry, President of Arrowhead Screening, brings extensive
+              Trev Ruberry, President of Arrowhead Screening, brings extensive
               experience in security screening, workforce compliance, and operational
               excellence.
             </p>
             <p className="mt-4 text-base leading-8 text-white/80">
-              Trevor has built a reputation for delivering dependable services while
+              Trev has built a reputation for delivering dependable services while
               supporting workforce development initiatives that help individuals gain
               meaningful employment and career growth opportunities.
             </p>
