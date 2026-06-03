@@ -69,10 +69,10 @@ export default function Home() {
             </div>
 
             <div className="mt-10 flex flex-wrap gap-4">
-              <a href="#about" className="primary-button">
+              <a href="/about" className="primary-button">
                 Our Services
               </a>
-              <a href="#footer" className="secondary-button">
+              <a href="/contact" className="secondary-button">
                 Contact
               </a>
             </div>
@@ -100,7 +100,7 @@ export default function Home() {
             <p>
               The company is led by co-founders Corey Janvier and Trevor Rouberry, two business leaders whose long-standing friendship is built on mutual respect, trust, and a shared commitment to Indigenous economic development.
             </p>
-            <a href="#about" className="primary-button">
+            <a href="/about" className="primary-button">
                 Learn More
             </a>
           </div>
