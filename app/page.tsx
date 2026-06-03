@@ -1,65 +1,131 @@
-import Image from "next/image";
+import Image from 'next/image'
+import { ShieldCheck, Cctv, Lock } from 'lucide-react'
+import SiteHeader from '@/components/SiteHeader'
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+      <header className="absolute inset-x-0 top-0 z-30">
+        <div className="section-shell">
+          <div className="flex min-h-24 items-center justify-between">
+
+            <SiteHeader absolute />
+
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </header>
+
+      <section
+        id="home"
+        className="relative isolate overflow-hidden"
+        style={{
+          backgroundImage:
+            "linear-gradient(90deg, rgba(12, 12, 12, 0.82) 0%, rgba(12, 12, 12, 0.5) 46%, rgba(12, 12, 12, 0.15) 100%), url('hero-bg.jpg')",
+          backgroundPosition: 'center',
+          backgroundSize: 'cover',
+        }}
+      >
+        <div className="section-shell relative z-10 grid min-h-screen gap-14 pt-40 pb-20 md:grid-cols-2 md:pt-82 md:pb-24">
+          <div className="max-w-xl self-start text-left">
+            <h1 className="font-[family-name:var(--font-display)] text-3xl font-bold leading-none uppercase text-white md:text-6xl">
+              <span className="text-lime-600">Rooted</span>
+              <br />
+              In Trust.
+              <br />
+              <span className="text-lime-600">Built For</span>
+              <br />
+              Protection.
+            </h1>
+
+            <hr className="mt-8 h-[2px] w-32 border-0 bg-lime-500" />
+
+            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-3">
+              <div className="flex flex-col items-start gap-3 text-white">
+                <ShieldCheck className="h-10 w-10 text-lime-500" strokeWidth={1.8} />
+                <p className="text-sm font-medium uppercase tracking-[0.16em] text-white/90">
+                  Trusted
+                  <br />
+                  Professionals
+                </p>
+              </div>
+
+              <div className="flex flex-col items-start gap-3 text-white">
+                <Cctv className="h-10 w-10 text-lime-500" strokeWidth={1.8} />
+                <p className="text-sm font-medium uppercase tracking-[0.16em] text-white/90">
+                  Advanced
+                  <br />
+                  Solutions
+                </p>
+              </div>
+
+              <div className="flex flex-col items-start gap-3 text-white">
+                <Lock className="h-10 w-10 text-lime-500" strokeWidth={1.8} />
+                <p className="text-sm font-medium uppercase tracking-[0.16em] text-white/90">
+                  24/7
+                  <br />
+                  Protection
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-10 flex flex-wrap gap-4">
+              <a href="#about" className="primary-button">
+                Our Services
+              </a>
+              <a href="#footer" className="secondary-button">
+                Contact
+              </a>
+            </div>
+          </div>
+
+          <div className="hidden md:block" />
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section id="about" className="bg-[url('/trees.png')] bg-bottom-right bg-size-[50%_auto] bg-no-repeat py-24 text-stone-900 md:py-32">
+        <div className="section-shell grid gap-10 md:grid-cols-[1.1fr_0.9fr] md:items-start">
+          <div>
+            <p className="text-sm uppercase tracking-[0.3em] text-stone-500">
+              Who We Are
+            </p>
+            <h2 className="mt-4 font-[family-name:var(--font-display)] text-4xl leading-tight md:text-5xl">
+              Protecting Communities. Creating Opportunities. Building Futures.
+            </h2>
+          </div>
+
+          <div className="space-y-6 text-base leading-8 text-stone-700">
+            <p>
+              Cedar Security Inc. was founded on a shared vision of creating meaningful opportunities for Indigenous people while delivering professional, reliable, and culturally grounded security services throughout British Columbia.
+            </p>
+            <p>
+              The company is led by co-founders Corey Janvier and Trevor Rouberry, two business leaders whose long-standing friendship is built on mutual respect, trust, and a shared commitment to Indigenous economic development.
+            </p>
+            <a href="#about" className="primary-button">
+                Learn More
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer
+        id="footer"
+        className="border-t border-white/10 bg-stone-950 py-8 text-white/70"
+      >
+        <div className="section-shell flex flex-col gap-4 text-sm md:flex-row md:items-center md:justify-between">
+          <p>© 2026 Cedar Security Inc. All rights reserved.</p>
+          <div className="flex gap-6">
+            <a href="#home" className="transition hover:text-white">
+              Back to top
+            </a>
+            <a
+              href="mailto:corey@cedarbrush.ca"
+              className="transition hover:text-white"
+            >
+              corey@cedarbrush.ca
+            </a>
+          </div>
+        </div>
+      </footer>
+    </main>
   );
 }
